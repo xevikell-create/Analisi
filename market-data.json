@@ -1,14 +1,14 @@
 {
   "provider": "yahoo",
-  "updatedAt": "2026-12-04T09:58:27.124045+00:00",
+  "updatedAt": "2026-12-04T18:56:56.469461+00:00",
   "quotes": {
     "First Solar": {
       "symbol": "FSLR",
-      "price": 153.22,
+      "price": 149.61,
       "currency": "USD",
       "change": 0,
       "percentChange": 0,
-      "timestamp": "2026-12-03T21:00:01+00:00",
+      "timestamp": "2026-12-04T18:56:52+00:00",
       "source": "Yahoo Finance"
     },
     "BYD": {
@@ -22,38 +22,38 @@
     },
     "Netflix": {
       "symbol": "NFLX",
-      "price": 59.78,
+      "price": 58.705,
       "currency": "USD",
       "change": 0,
       "percentChange": 0,
-      "timestamp": "2026-12-03T21:00:00+00:00",
+      "timestamp": "2026-12-04T18:56:55+00:00",
       "source": "Yahoo Finance"
     },
     "Meta Platforms": {
       "symbol": "META",
-      "price": 627.51,
+      "price": 627.935,
       "currency": "USD",
       "change": 0,
       "percentChange": 0,
-      "timestamp": "2026-12-03T21:00:01+00:00",
+      "timestamp": "2026-12-04T18:56:55+00:00",
       "source": "Yahoo Finance"
     },
     "Apple": {
       "symbol": "AAPL",
-      "price": 346.85,
+      "price": 345.99,
       "currency": "USD",
       "change": 0,
       "percentChange": 0,
-      "timestamp": "2026-12-03T21:00:01+00:00",
+      "timestamp": "2026-12-04T18:56:54+00:00",
       "source": "Yahoo Finance"
     },
     "Palantir Technologies": {
       "symbol": "PLTR",
-      "price": 181.77,
+      "price": 178.91,
       "currency": "USD",
       "change": 0,
       "percentChange": 0,
-      "timestamp": "2026-12-03T21:00:00+00:00",
+      "timestamp": "2026-12-04T18:56:50+00:00",
       "source": "Yahoo Finance"
     },
     "Toyota": {
@@ -67,76 +67,76 @@
     },
     "AMD": {
       "symbol": "AMD",
-      "price": 490.43,
+      "price": 450.79,
       "currency": "USD",
       "change": 0,
       "percentChange": 0,
-      "timestamp": "2026-12-03T21:00:01+00:00",
+      "timestamp": "2026-12-04T18:56:56+00:00",
       "source": "Yahoo Finance"
     },
     "Nvidia": {
       "symbol": "NVDA",
-      "price": 150.57,
+      "price": 139.045,
       "currency": "USD",
       "change": 0,
       "percentChange": 0,
-      "timestamp": "2026-12-03T21:00:00+00:00",
+      "timestamp": "2026-12-04T18:56:57+00:00",
       "source": "Yahoo Finance"
     },
     "CaixaBank": {
       "symbol": "CABK.MC",
-      "price": 11.295,
+      "price": 11.26,
       "currency": "EUR",
       "change": 0,
       "percentChange": 0,
-      "timestamp": "2026-12-04T09:43:14+00:00",
+      "timestamp": "2026-12-04T16:35:23+00:00",
       "source": "Yahoo Finance"
     },
     "Vanguard S&P 500 Dist ETF": {
       "symbol": "VUSA.L",
-      "price": 107.688,
+      "price": 106.93,
       "currency": "GBP",
       "change": 0,
       "percentChange": 0,
-      "timestamp": "2026-12-04T09:43:11+00:00",
+      "timestamp": "2026-12-04T16:35:20+00:00",
       "source": "Yahoo Finance"
     },
     "Amazon": {
       "symbol": "AMZN",
-      "price": 258.78,
+      "price": 254.15,
       "currency": "USD",
       "change": 0,
       "percentChange": 0,
-      "timestamp": "2026-12-03T21:00:01+00:00",
+      "timestamp": "2026-12-04T18:56:57+00:00",
       "source": "Yahoo Finance"
     },
     "NextEra Energy": {
       "symbol": "NEE",
-      "price": 87.44,
+      "price": 87.28,
       "currency": "USD",
       "change": 0,
       "percentChange": 0,
-      "timestamp": "2026-12-03T21:00:03+00:00",
+      "timestamp": "2026-12-04T18:56:57+00:00",
       "source": "Yahoo Finance"
     },
     "iShares Core MSCI World Acc": {
       "symbol": "SWDA.L",
-      "price": 108.71,
+      "price": 108.07,
       "currency": "GBP",
       "change": 0,
       "percentChange": 0,
-      "timestamp": "2026-12-04T09:42:19+00:00",
+      "timestamp": "2026-12-04T16:35:27+00:00",
       "source": "Yahoo Finance"
     }
   },
   "fxRates": {
-    "USD_EUR": 0.92362,
-    "HKD_EUR": 0.11791,
-    "JPY_EUR": 0.00576,
-    "GBP_EUR": 1.199
+    "USD_EUR": 0.92584,
+    "HKD_EUR": 0.11819,
+    "JPY_EUR": 0.0057488,
+    "GBP_EUR": 1.1989
   },
   "crypto": {
-    "ETH_EUR": 1428.84
+    "ETH_EUR": 1423.39
   },
   "primaryError": "HTTP Error 429: Too Many Requests"
 }

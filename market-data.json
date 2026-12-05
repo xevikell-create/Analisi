@@ -1,6 +1,6 @@
 {
   "provider": "yahoo",
-  "updatedAt": "2026-12-05T09:50:17.408610+00:00",
+  "updatedAt": "2026-12-05T18:43:13.171272+00:00",
   "quotes": {
     "First Solar": {
       "symbol": "FSLR",
@@ -71,7 +71,7 @@
       "currency": "USD",
       "change": 0,
       "percentChange": 0,
-      "timestamp": "2026-12-04T21:00:00+00:00",
+      "timestamp": "2026-12-04T21:00:01+00:00",
       "source": "Yahoo Finance"
     },
     "Nvidia": {
@@ -136,7 +136,7 @@
     "GBP_EUR": 1.1989
   },
   "crypto": {
-    "ETH_EUR": 1286.01
+    "ETH_EUR": 1224.68
   },
   "primaryError": "HTTP Error 429: Too Many Requests"
 }

@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-09T02:32:59Z",
+  "updatedAt": "2026-12-09T16:29:33Z",
   "assets": {
     "GOOGL": {
       "name": "Alphabet",
@@ -10,7 +10,7 @@
       "sector": "Communication",
       "country": "USA",
       "theme": "Tecnología/comunicación",
-      "price": 284.55,
+      "price": 282.06,
       "currency": "USD",
       "revenueGrowth": 20.05,
       "epsGrowth": 112.48,
@@ -34,7 +34,7 @@
         }
       ],
       "secError": "HTTP Error 403: Forbidden",
-      "marketUpdatedAt": "2026-12-09T02:32:47Z",
+      "marketUpdatedAt": "2026-12-09T16:29:24Z",
       "marketSource": "Yahoo Finance"
     },
     "META": {
@@ -45,7 +45,7 @@
       "sector": "Communication",
       "country": "USA",
       "theme": "Tecnología/comunicación",
-      "price": 660.62,
+      "price": 651.01,
       "currency": "USD",
       "revenueGrowth": 27.65,
       "epsGrowth": -3.75,
@@ -69,7 +69,7 @@
         }
       ],
       "secError": "HTTP Error 403: Forbidden",
-      "marketUpdatedAt": "2026-12-09T02:32:47Z",
+      "marketUpdatedAt": "2026-12-09T16:29:24Z",
       "marketSource": "Yahoo Finance"
     },
     "TSM": {
@@ -80,7 +80,7 @@
       "sector": "Semiconductors",
       "country": "Taiwan",
       "theme": "IA/semiconductores",
-      "price": 337.64,
+      "price": 339.925,
       "currency": "USD",
       "revenueGrowth": 30.6,
       "epsGrowth": 53.4,
@@ -103,7 +103,7 @@
           "name": "Yahoo Finance"
         }
       ],
-      "marketUpdatedAt": "2026-12-09T02:32:47Z",
+      "marketUpdatedAt": "2026-12-09T16:29:24Z",
       "marketSource": "Yahoo Finance"
     },
     "BRK.B": {
@@ -114,7 +114,7 @@
       "sector": "Financials",
       "country": "USA",
       "theme": "Finanzas",
-      "price": 577.37,
+      "price": 572.93,
       "currency": "USD",
       "revenueGrowth": 3.93,
       "epsGrowth": 36.32,
@@ -138,7 +138,7 @@
         }
       ],
       "secError": "HTTP Error 403: Forbidden",
-      "marketUpdatedAt": "2026-12-09T02:32:47Z",
+      "marketUpdatedAt": "2026-12-09T16:29:24Z",
       "marketSource": "Yahoo Finance"
     },
     "AMZN": {
@@ -149,7 +149,7 @@
       "sector": "Consumer",
       "country": "USA",
       "theme": "Consumo",
-      "price": 259.43,
+      "price": 258.635,
       "currency": "USD",
       "revenueGrowth": 12.0,
       "epsGrowth": 20.0,
@@ -172,7 +172,7 @@
         }
       ],
       "secError": "HTTP Error 403: Forbidden",
-      "marketUpdatedAt": "2026-12-09T02:32:47Z",
+      "marketUpdatedAt": "2026-12-09T16:29:24Z",
       "marketSource": "Yahoo Finance"
     },
     "AAPL": {
@@ -184,7 +184,7 @@
       "country": "USA",
       "theme": "Tecnología/comunicación",
       "secError": "HTTP Error 403: Forbidden",
-      "price": 354.05,
+      "price": 352.12,
       "currency": "USD",
       "updatedAt": "2026-09-08T19:23:10Z",
       "sources": [
@@ -193,7 +193,7 @@
           "name": "Yahoo Finance"
         }
       ],
-      "marketUpdatedAt": "2026-12-09T02:32:47Z",
+      "marketUpdatedAt": "2026-12-09T16:29:24Z",
       "marketSource": "Yahoo Finance"
     },
     "MSFT": {
@@ -205,7 +205,7 @@
       "country": "USA",
       "theme": "Tecnología/comunicación",
       "secError": "HTTP Error 403: Forbidden",
-      "price": 476.88,
+      "price": 458.69,
       "currency": "USD",
       "updatedAt": "2026-09-08T19:23:10Z",
       "sources": [
@@ -214,7 +214,7 @@
           "name": "Yahoo Finance"
         }
       ],
-      "marketUpdatedAt": "2026-12-09T02:32:48Z",
+      "marketUpdatedAt": "2026-12-09T16:29:24Z",
       "marketSource": "Yahoo Finance"
     },
     "NVDA": {
@@ -226,7 +226,7 @@
       "country": "USA",
       "theme": "IA/semiconductores",
       "secError": "HTTP Error 403: Forbidden",
-      "price": 129.86,
+      "price": 133.0,
       "currency": "USD",
       "updatedAt": "2026-09-08T19:23:10Z",
       "sources": [
@@ -235,7 +235,7 @@
           "name": "Yahoo Finance"
         }
       ],
-      "marketUpdatedAt": "2026-12-09T02:32:48Z",
+      "marketUpdatedAt": "2026-12-09T16:29:25Z",
       "marketSource": "Yahoo Finance"
     },
     "AMD": {
@@ -247,7 +247,7 @@
       "country": "USA",
       "theme": "IA/semiconductores",
       "secError": "HTTP Error 403: Forbidden",
-      "price": 418.96,
+      "price": 436.38,
       "currency": "USD",
       "updatedAt": "2026-09-08T19:23:10Z",
       "sources": [
@@ -256,7 +256,7 @@
           "name": "Yahoo Finance"
         }
       ],
-      "marketUpdatedAt": "2026-12-09T02:32:48Z",
+      "marketUpdatedAt": "2026-12-09T16:29:25Z",
       "marketSource": "Yahoo Finance"
     },
     "AVGO": {
@@ -268,7 +268,7 @@
       "country": "USA",
       "theme": "IA/semiconductores",
       "secError": "HTTP Error 403: Forbidden",
-      "price": 312.04,
+      "price": 314.33,
       "currency": "USD",
       "updatedAt": "2026-09-08T19:23:10Z",
       "sources": [
@@ -277,7 +277,7 @@
           "name": "Yahoo Finance"
         }
       ],
-      "marketUpdatedAt": "2026-12-09T02:32:48Z",
+      "marketUpdatedAt": "2026-12-09T16:29:25Z",
       "marketSource": "Yahoo Finance"
     },
     "JPM": {
@@ -289,7 +289,7 @@
       "country": "USA",
       "theme": "Bancos",
       "secError": "HTTP Error 403: Forbidden",
-      "price": 311.53,
+      "price": 313.97,
       "currency": "USD",
       "updatedAt": "2026-09-08T19:23:10Z",
       "sources": [
@@ -298,7 +298,7 @@
           "name": "Yahoo Finance"
         }
       ],
-      "marketUpdatedAt": "2026-12-09T02:32:48Z",
+      "marketUpdatedAt": "2026-12-09T16:29:25Z",
       "marketSource": "Yahoo Finance"
     },
     "V": {
@@ -310,7 +310,7 @@
       "country": "USA",
       "theme": "Finanzas",
       "secError": "HTTP Error 403: Forbidden",
-      "price": 437.47,
+      "price": 440.22,
       "currency": "USD",
       "updatedAt": "2026-09-08T19:23:11Z",
       "sources": [
@@ -319,7 +319,7 @@
           "name": "Yahoo Finance"
         }
       ],
-      "marketUpdatedAt": "2026-12-09T02:32:48Z",
+      "marketUpdatedAt": "2026-12-09T16:29:25Z",
       "marketSource": "Yahoo Finance"
     },
     "KO": {
@@ -331,7 +331,7 @@
       "country": "USA",
       "theme": "Consumo",
       "secError": "HTTP Error 403: Forbidden",
-      "price": 97.05,
+      "price": 95.68,
       "currency": "USD",
       "updatedAt": "2026-09-08T19:23:11Z",
       "sources": [
@@ -340,7 +340,7 @@
           "name": "Yahoo Finance"
         }
       ],
-      "marketUpdatedAt": "2026-12-09T02:32:49Z",
+      "marketUpdatedAt": "2026-12-09T16:29:25Z",
       "marketSource": "Yahoo Finance"
     },
     "JNJ": {
@@ -352,7 +352,7 @@
       "country": "USA",
       "theme": "Salud",
       "secError": "HTTP Error 403: Forbidden",
-      "price": 267.84,
+      "price": 264.27,
       "currency": "USD",
       "updatedAt": "2026-09-08T19:23:11Z",
       "sources": [
@@ -361,7 +361,7 @@
           "name": "Yahoo Finance"
         }
       ],
-      "marketUpdatedAt": "2026-12-09T02:32:49Z",
+      "marketUpdatedAt": "2026-12-09T16:29:25Z",
       "marketSource": "Yahoo Finance"
     },
     "NEE": {
@@ -373,7 +373,7 @@
       "country": "USA",
       "theme": "Energía",
       "secError": "HTTP Error 403: Forbidden",
-      "price": 85.39,
+      "price": 84.96,
       "currency": "USD",
       "updatedAt": "2026-09-08T19:23:11Z",
       "sources": [
@@ -382,7 +382,7 @@
           "name": "Yahoo Finance"
         }
       ],
-      "marketUpdatedAt": "2026-12-09T02:32:49Z",
+      "marketUpdatedAt": "2026-12-09T16:29:26Z",
       "marketSource": "Yahoo Finance"
     },
     "FSLR": {
@@ -394,7 +394,7 @@
       "country": "USA",
       "theme": "Energía",
       "secError": "HTTP Error 403: Forbidden",
-      "price": 145.04,
+      "price": 146.74,
       "currency": "USD",
       "updatedAt": "2026-09-08T19:23:11Z",
       "sources": [
@@ -403,7 +403,7 @@
           "name": "Yahoo Finance"
         }
       ],
-      "marketUpdatedAt": "2026-12-09T02:32:49Z",
+      "marketUpdatedAt": "2026-12-09T16:29:26Z",
       "marketSource": "Yahoo Finance"
     },
     "SWDA": {
@@ -414,9 +414,9 @@
       "sector": "Core Global",
       "country": "Global",
       "theme": "Core global",
-      "price": 10665.0,
+      "price": 10712.0,
       "currency": "GBp",
-      "marketUpdatedAt": "2026-12-09T02:32:49Z",
+      "marketUpdatedAt": "2026-12-09T16:29:26Z",
       "marketSource": "Yahoo Finance"
     },
     "VUSA": {
@@ -427,9 +427,9 @@
       "sector": "Core USA",
       "country": "USA",
       "theme": "USA/core",
-      "price": 105.232,
+      "price": 105.655,
       "currency": "GBP",
-      "marketUpdatedAt": "2026-12-09T02:32:49Z",
+      "marketUpdatedAt": "2026-12-09T16:29:26Z",
       "marketSource": "Yahoo Finance"
     },
     "1211.HK": {
@@ -440,9 +440,9 @@
       "sector": "Industrials",
       "country": "China",
       "theme": "Industriales",
-      "price": 53.5,
+      "price": 53.45,
       "currency": "HKD",
-      "marketUpdatedAt": "2026-12-09T02:32:50Z",
+      "marketUpdatedAt": "2026-12-09T16:29:26Z",
       "marketSource": "Yahoo Finance"
     },
     "PLTR": {
@@ -453,9 +453,9 @@
       "sector": "Technology",
       "country": "USA",
       "theme": "Palantir",
-      "price": 184.42,
+      "price": 187.42,
       "currency": "USD",
-      "marketUpdatedAt": "2026-12-09T02:32:50Z",
+      "marketUpdatedAt": "2026-12-09T16:29:26Z",
       "marketSource": "Yahoo Finance"
     },
     "NFLX": {
@@ -466,9 +466,9 @@
       "sector": "Consumer",
       "country": "USA",
       "theme": "Consumo",
-      "price": 59.46,
+      "price": 59.87,
       "currency": "USD",
-      "marketUpdatedAt": "2026-12-09T02:32:50Z",
+      "marketUpdatedAt": "2026-12-09T16:29:26Z",
       "marketSource": "Yahoo Finance"
     },
     "TM": {
@@ -479,9 +479,9 @@
       "sector": "Industrials",
       "country": "Japan",
       "theme": "Industriales",
-      "price": 211.45,
+      "price": 209.39,
       "currency": "USD",
-      "marketUpdatedAt": "2026-12-09T02:32:50Z",
+      "marketUpdatedAt": "2026-12-09T16:29:26Z",
       "marketSource": "Yahoo Finance"
     },
     "CABK": {
@@ -492,9 +492,9 @@
       "sector": "Financials",
       "country": "Spain",
       "theme": "Bancos",
-      "price": 11.21,
+      "price": 11.32,
       "currency": "EUR",
-      "marketUpdatedAt": "2026-12-09T02:32:50Z",
+      "marketUpdatedAt": "2026-12-09T16:29:27Z",
       "marketSource": "Yahoo Finance"
     },
     "ETH-USD": {
@@ -505,9 +505,9 @@
       "sector": "Crypto",
       "country": "Global",
       "theme": "Otros",
-      "price": 1417.68,
+      "price": 1512.01,
       "currency": "USD",
-      "marketUpdatedAt": "2026-12-09T02:32:50Z",
+      "marketUpdatedAt": "2026-12-09T16:29:27Z",
       "marketSource": "Yahoo Finance"
     },
     "ASML": {
@@ -518,9 +518,9 @@
       "sector": "Semiconductors",
       "country": "Netherlands",
       "theme": "IA/semiconductores",
-      "price": 1329.57,
+      "price": 1300.76,
       "currency": "USD",
-      "marketUpdatedAt": "2026-12-09T02:32:51Z",
+      "marketUpdatedAt": "2026-12-09T16:29:27Z",
       "marketSource": "Yahoo Finance"
     },
     "MA": {
@@ -531,9 +531,9 @@
       "sector": "Financials",
       "country": "USA",
       "theme": "Finanzas",
-      "price": 677.43,
+      "price": 679.83,
       "currency": "USD",
-      "marketUpdatedAt": "2026-12-09T02:32:51Z",
+      "marketUpdatedAt": "2026-12-09T16:29:27Z",
       "marketSource": "Yahoo Finance"
     },
     "PEP": {
@@ -544,9 +544,9 @@
       "sector": "Consumer Defensive",
       "country": "USA",
       "theme": "Consumo",
-      "price": 137.1,
+      "price": 136.04,
       "currency": "USD",
-      "marketUpdatedAt": "2026-12-09T02:32:51Z",
+      "marketUpdatedAt": "2026-12-09T16:29:27Z",
       "marketSource": "Yahoo Finance"
     },
     "COST": {
@@ -557,9 +557,9 @@
       "sector": "Consumer",
       "country": "USA",
       "theme": "Consumo",
-      "price": 1085.86,
+      "price": 1078.95,
       "currency": "USD",
-      "marketUpdatedAt": "2026-12-09T02:32:51Z",
+      "marketUpdatedAt": "2026-12-09T16:29:27Z",
       "marketSource": "Yahoo Finance"
     },
     "PG": {
@@ -570,9 +570,9 @@
       "sector": "Consumer Defensive",
       "country": "USA",
       "theme": "Consumo",
-      "price": 177.08,
+      "price": 176.23,
       "currency": "USD",
-      "marketUpdatedAt": "2026-12-09T02:32:51Z",
+      "marketUpdatedAt": "2026-12-09T16:29:28Z",
       "marketSource": "Yahoo Finance"
     },
     "LLY": {
@@ -583,9 +583,9 @@
       "sector": "Health Care",
       "country": "USA",
       "theme": "Salud",
-      "price": 1424.1,
+      "price": 1413.48,
       "currency": "USD",
-      "marketUpdatedAt": "2026-12-09T02:32:52Z",
+      "marketUpdatedAt": "2026-12-09T16:29:28Z",
       "marketSource": "Yahoo Finance"
     },
     "UNH": {
@@ -596,9 +596,9 @@
       "sector": "Health Care",
       "country": "USA",
       "theme": "Salud",
-      "price": 361.58,
+      "price": 357.76,
       "currency": "USD",
-      "marketUpdatedAt": "2026-12-09T02:32:52Z",
+      "marketUpdatedAt": "2026-12-09T16:29:28Z",
       "marketSource": "Yahoo Finance"
     },
     "NVO": {
@@ -609,9 +609,9 @@
       "sector": "Health Care",
       "country": "Denmark",
       "theme": "Salud",
-      "price": 40.74,
+      "price": 41.535,
       "currency": "USD",
-      "marketUpdatedAt": "2026-12-09T02:32:52Z",
+      "marketUpdatedAt": "2026-12-09T16:29:28Z",
       "marketSource": "Yahoo Finance"
     },
     "XOM": {
@@ -622,9 +622,9 @@
       "sector": "Energy",
       "country": "USA",
       "theme": "Energía",
-      "price": 162.74,
+      "price": 164.105,
       "currency": "USD",
-      "marketUpdatedAt": "2026-12-09T02:32:52Z",
+      "marketUpdatedAt": "2026-12-09T16:29:28Z",
       "marketSource": "Yahoo Finance"
     },
     "CVX": {
@@ -635,9 +635,9 @@
       "sector": "Energy",
       "country": "USA",
       "theme": "Energía",
-      "price": 212.45,
+      "price": 213.62,
       "currency": "USD",
-      "marketUpdatedAt": "2026-12-09T02:32:52Z",
+      "marketUpdatedAt": "2026-12-09T16:29:28Z",
       "marketSource": "Yahoo Finance"
     },
     "LIN": {
@@ -648,9 +648,9 @@
       "sector": "Materials",
       "country": "USA",
       "theme": "Materiales",
-      "price": 517.4,
+      "price": 518.47,
       "currency": "USD",
-      "marketUpdatedAt": "2026-12-09T02:32:53Z",
+      "marketUpdatedAt": "2026-12-09T16:29:28Z",
       "marketSource": "Yahoo Finance"
     },
     "FCX": {
@@ -661,9 +661,9 @@
       "sector": "Materials",
       "country": "USA",
       "theme": "Materiales",
-      "price": 52.81,
+      "price": 53.22,
       "currency": "USD",
-      "marketUpdatedAt": "2026-12-09T02:32:53Z",
+      "marketUpdatedAt": "2026-12-09T16:29:29Z",
       "marketSource": "Yahoo Finance"
     },
     "NEM": {
@@ -674,9 +674,9 @@
       "sector": "Materials",
       "country": "USA",
       "theme": "Materiales",
-      "price": 111.36,
+      "price": 112.365,
       "currency": "USD",
-      "marketUpdatedAt": "2026-12-09T02:32:53Z",
+      "marketUpdatedAt": "2026-12-09T16:29:29Z",
       "marketSource": "Yahoo Finance"
     },
     "BHP": {
@@ -687,9 +687,9 @@
       "sector": "Materials",
       "country": "Australia",
       "theme": "Materiales",
-      "price": 76.23,
+      "price": 76.66,
       "currency": "USD",
-      "marketUpdatedAt": "2026-12-09T02:32:53Z",
+      "marketUpdatedAt": "2026-12-09T16:29:29Z",
       "marketSource": "Yahoo Finance"
     },
     "RIO": {
@@ -700,9 +700,9 @@
       "sector": "Materials",
       "country": "UK",
       "theme": "Materiales",
-      "price": 80.05,
+      "price": 80.64,
       "currency": "USD",
-      "marketUpdatedAt": "2026-12-09T02:32:53Z",
+      "marketUpdatedAt": "2026-12-09T16:29:29Z",
       "marketSource": "Yahoo Finance"
     },
     "SHW": {
@@ -713,9 +713,9 @@
       "sector": "Materials",
       "country": "USA",
       "theme": "Materiales",
-      "price": 354.73,
+      "price": 355.535,
       "currency": "USD",
-      "marketUpdatedAt": "2026-12-09T02:32:54Z",
+      "marketUpdatedAt": "2026-12-09T16:29:29Z",
       "marketSource": "Yahoo Finance"
     },
     "CAT": {
@@ -726,9 +726,9 @@
       "sector": "Industrials",
       "country": "USA",
       "theme": "Industriales",
-      "price": 563.4,
+      "price": 566.41,
       "currency": "USD",
-      "marketUpdatedAt": "2026-12-09T02:32:54Z",
+      "marketUpdatedAt": "2026-12-09T16:29:29Z",
       "marketSource": "Yahoo Finance"
     },
     "SIE.DE": {
@@ -739,9 +739,9 @@
       "sector": "Industrials",
       "country": "Germany",
       "theme": "Industriales",
-      "price": 264.95,
+      "price": 267.95,
       "currency": "EUR",
-      "marketUpdatedAt": "2026-12-09T02:32:54Z",
+      "marketUpdatedAt": "2026-12-09T16:29:29Z",
       "marketSource": "Yahoo Finance"
     },
     "SU.PA": {
@@ -752,9 +752,9 @@
       "sector": "Industrials",
       "country": "France",
       "theme": "Industriales",
-      "price": 226.85,
+      "price": 230.35,
       "currency": "EUR",
-      "marketUpdatedAt": "2026-12-09T02:32:54Z",
+      "marketUpdatedAt": "2026-12-09T16:29:30Z",
       "marketSource": "Yahoo Finance"
     },
     "HON": {
@@ -765,9 +765,9 @@
       "sector": "Industrials",
       "country": "USA",
       "theme": "Industriales",
-      "price": 231.7,
+      "price": 233.815,
       "currency": "USD",
-      "marketUpdatedAt": "2026-12-09T02:32:54Z",
+      "marketUpdatedAt": "2026-12-09T16:29:30Z",
       "marketSource": "Yahoo Finance"
     },
     "MCD": {
@@ -778,9 +778,9 @@
       "sector": "Consumer",
       "country": "USA",
       "theme": "Consumo",
-      "price": 283.35,
+      "price": 282.29,
       "currency": "USD",
-      "marketUpdatedAt": "2026-12-09T02:32:54Z",
+      "marketUpdatedAt": "2026-12-09T16:29:30Z",
       "marketSource": "Yahoo Finance"
     },
     "NKE": {
@@ -791,9 +791,9 @@
       "sector": "Consumer",
       "country": "USA",
       "theme": "Consumo",
-      "price": 34.38,
+      "price": 34.78,
       "currency": "USD",
-      "marketUpdatedAt": "2026-12-09T02:32:55Z",
+      "marketUpdatedAt": "2026-12-09T16:29:30Z",
       "marketSource": "Yahoo Finance"
     },
     "ADBE": {
@@ -804,9 +804,9 @@
       "sector": "Technology",
       "country": "USA",
       "theme": "Tecnología/comunicación",
-      "price": 220.58,
+      "price": 211.9,
       "currency": "USD",
-      "marketUpdatedAt": "2026-12-09T02:32:55Z",
+      "marketUpdatedAt": "2026-12-09T16:29:30Z",
       "marketSource": "Yahoo Finance"
     },
     "CRM": {
@@ -817,9 +817,9 @@
       "sector": "Technology",
       "country": "USA",
       "theme": "Tecnología/comunicación",
-      "price": 183.38,
+      "price": 177.995,
       "currency": "USD",
-      "marketUpdatedAt": "2026-12-09T02:32:55Z",
+      "marketUpdatedAt": "2026-12-09T16:29:30Z",
       "marketSource": "Yahoo Finance"
     },
     "ORCL": {
@@ -830,9 +830,9 @@
       "sector": "Technology",
       "country": "USA",
       "theme": "Tecnología/comunicación",
-      "price": 97.18,
+      "price": 99.307,
       "currency": "USD",
-      "marketUpdatedAt": "2026-12-09T02:32:55Z",
+      "marketUpdatedAt": "2026-12-09T16:29:30Z",
       "marketSource": "Yahoo Finance"
     },
     "NOW": {
@@ -843,9 +843,9 @@
       "sector": "Technology",
       "country": "USA",
       "theme": "Tecnología/comunicación",
-      "price": 86.17,
+      "price": 85.02,
       "currency": "USD",
-      "marketUpdatedAt": "2026-12-09T02:32:55Z",
+      "marketUpdatedAt": "2026-12-09T16:29:31Z",
       "marketSource": "Yahoo Finance"
     },
     "BAS.DE": {
@@ -856,9 +856,9 @@
       "sector": "Materials",
       "country": "Germany",
       "theme": "Materiales",
-      "price": 51.78,
+      "price": 52.4,
       "currency": "EUR",
-      "marketUpdatedAt": "2026-12-09T02:32:55Z",
+      "marketUpdatedAt": "2026-12-09T16:29:31Z",
       "marketSource": "Yahoo Finance"
     },
     "AI.PA": {
@@ -869,9 +869,9 @@
       "sector": "Materials",
       "country": "France",
       "theme": "Materiales",
-      "price": 193.86,
+      "price": 193.58,
       "currency": "EUR",
-      "marketUpdatedAt": "2026-12-09T02:32:56Z",
+      "marketUpdatedAt": "2026-12-09T16:29:31Z",
       "marketSource": "Yahoo Finance"
     },
     "WMIN": {
@@ -882,9 +882,9 @@
       "sector": "Materials",
       "country": "Global",
       "theme": "Materiales",
-      "price": 50.19,
+      "price": 50.63,
       "currency": "EUR",
-      "marketUpdatedAt": "2026-12-09T02:32:56Z",
+      "marketUpdatedAt": "2026-12-09T16:29:31Z",
       "marketSource": "Yahoo Finance"
     },
     "WMTS": {
@@ -905,9 +905,9 @@
       "sector": "Small Cap",
       "country": "Global",
       "theme": "Otros",
-      "price": 140.77,
+      "price": 142.1,
       "currency": "USD",
-      "marketUpdatedAt": "2026-12-09T02:32:56Z",
+      "marketUpdatedAt": "2026-12-09T16:29:31Z",
       "marketSource": "Yahoo Finance"
     },
     "WQDV": {
@@ -918,9 +918,9 @@
       "sector": "Global",
       "country": "Global",
       "theme": "Otros",
-      "price": 9.4113,
+      "price": 9.465,
       "currency": "USD",
-      "marketUpdatedAt": "2026-12-09T02:32:56Z",
+      "marketUpdatedAt": "2026-12-09T16:29:31Z",
       "marketSource": "Yahoo Finance"
     },
     "INRG": {
@@ -931,9 +931,9 @@
       "sector": "Energy",
       "country": "Global",
       "theme": "Energía",
-      "price": 638.25,
+      "price": 646.0,
       "currency": "GBp",
-      "marketUpdatedAt": "2026-12-09T02:32:56Z",
+      "marketUpdatedAt": "2026-12-09T16:29:31Z",
       "marketSource": "Yahoo Finance"
     },
     "WHEA": {
@@ -944,9 +944,9 @@
       "sector": "Health Care",
       "country": "Global",
       "theme": "Salud",
-      "price": 78.7,
+      "price": 78.3,
       "currency": "USD",
-      "marketUpdatedAt": "2026-12-09T02:32:57Z",
+      "marketUpdatedAt": "2026-12-09T16:29:32Z",
       "marketSource": "Yahoo Finance"
     },
     "WOSC": {
@@ -957,9 +957,9 @@
       "sector": "Consumer Defensive",
       "country": "Global",
       "theme": "Consumo",
-      "price": 108.06,
+      "price": 108.83,
       "currency": "GBP",
-      "marketUpdatedAt": "2026-12-09T02:32:57Z",
+      "marketUpdatedAt": "2026-12-09T16:29:32Z",
       "marketSource": "Yahoo Finance"
     },
     "WIND": {

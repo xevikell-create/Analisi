@@ -1,6 +1,6 @@
 {
   "provider": "yahoo",
-  "updatedAt": "2026-12-12T04:34:09.613176+00:00",
+  "updatedAt": "2026-12-12T20:11:52.149538+00:00",
   "quotes": {
     "First Solar": {
       "symbol": "FSLR",
@@ -17,7 +17,7 @@
       "currency": "HKD",
       "change": 0,
       "percentChange": 0,
-      "timestamp": "2026-12-11T08:08:35+00:00",
+      "timestamp": "2026-12-11T08:08:34+00:00",
       "source": "Yahoo Finance"
     },
     "Netflix": {
@@ -136,7 +136,7 @@
     "GBP_EUR": 1.1975
   },
   "crypto": {
-    "ETH_EUR": 1352.94
+    "ETH_EUR": 1357.2
   },
   "primaryError": "HTTP Error 429: Too Many Requests"
 }

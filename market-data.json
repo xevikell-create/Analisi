@@ -1,14 +1,14 @@
 {
   "provider": "yahoo",
-  "updatedAt": "2026-12-16T16:15:46.560518+00:00",
+  "updatedAt": "2026-12-16T23:12:46.985758+00:00",
   "quotes": {
     "First Solar": {
       "symbol": "FSLR",
-      "price": 135.665,
+      "price": 140.54,
       "currency": "USD",
       "change": 0,
       "percentChange": 0,
-      "timestamp": "2026-12-16T16:15:29+00:00",
+      "timestamp": "2026-12-16T21:00:01+00:00",
       "source": "Yahoo Finance"
     },
     "BYD": {
@@ -22,38 +22,38 @@
     },
     "Netflix": {
       "symbol": "NFLX",
-      "price": 59.055,
+      "price": 59.6,
       "currency": "USD",
       "change": 0,
       "percentChange": 0,
-      "timestamp": "2026-12-16T16:15:46+00:00",
+      "timestamp": "2026-12-16T21:00:01+00:00",
       "source": "Yahoo Finance"
     },
     "Meta Platforms": {
       "symbol": "META",
-      "price": 666.04,
+      "price": 677.91,
       "currency": "USD",
       "change": 0,
       "percentChange": 0,
-      "timestamp": "2026-12-16T16:15:41+00:00",
+      "timestamp": "2026-12-16T21:00:01+00:00",
       "source": "Yahoo Finance"
     },
     "Apple": {
       "symbol": "AAPL",
-      "price": 324.19,
+      "price": 326.57,
       "currency": "USD",
       "change": 0,
       "percentChange": 0,
-      "timestamp": "2026-12-16T16:15:45+00:00",
+      "timestamp": "2026-12-16T21:00:01+00:00",
       "source": "Yahoo Finance"
     },
     "Palantir Technologies": {
       "symbol": "PLTR",
-      "price": 178.55,
+      "price": 182.96,
       "currency": "USD",
       "change": 0,
       "percentChange": 0,
-      "timestamp": "2026-12-16T16:15:45+00:00",
+      "timestamp": "2026-12-16T21:00:01+00:00",
       "source": "Yahoo Finance"
     },
     "Toyota": {
@@ -67,65 +67,65 @@
     },
     "AMD": {
       "symbol": "AMD",
-      "price": 434.079,
+      "price": 454.45,
       "currency": "USD",
       "change": 0,
       "percentChange": 0,
-      "timestamp": "2026-12-16T16:15:46+00:00",
+      "timestamp": "2026-12-16T21:00:01+00:00",
       "source": "Yahoo Finance"
     },
     "Nvidia": {
       "symbol": "NVDA",
-      "price": 118.806,
+      "price": 123.28,
       "currency": "USD",
       "change": 0,
       "percentChange": 0,
-      "timestamp": "2026-12-16T16:15:47+00:00",
+      "timestamp": "2026-12-16T21:00:00+00:00",
       "source": "Yahoo Finance"
     },
     "CaixaBank": {
       "symbol": "CABK.MC",
-      "price": 10.34,
+      "price": 10.345,
       "currency": "EUR",
       "change": 0,
       "percentChange": 0,
-      "timestamp": "2026-12-16T16:00:46+00:00",
+      "timestamp": "2026-12-16T16:35:05+00:00",
       "source": "Yahoo Finance"
     },
     "Vanguard S&P 500 Dist ETF": {
       "symbol": "VUSA.L",
-      "price": 102.925,
+      "price": 102.9025,
       "currency": "GBP",
       "change": 0,
       "percentChange": 0,
-      "timestamp": "2026-12-16T16:00:30+00:00",
+      "timestamp": "2026-12-16T16:35:02+00:00",
       "source": "Yahoo Finance"
     },
     "Amazon": {
       "symbol": "AMZN",
-      "price": 246.31,
+      "price": 250.29,
       "currency": "USD",
       "change": 0,
       "percentChange": 0,
-      "timestamp": "2026-12-16T16:15:46+00:00",
+      "timestamp": "2026-12-16T21:00:00+00:00",
       "source": "Yahoo Finance"
     },
     "NextEra Energy": {
       "symbol": "NEE",
-      "price": 78.86,
+      "price": 80.09,
       "currency": "USD",
       "change": 0,
       "percentChange": 0,
-      "timestamp": "2026-12-16T16:15:37+00:00",
+      "timestamp": "2026-12-16T21:00:02+00:00",
       "source": "Yahoo Finance"
     },
     "iShares Core MSCI World Acc": {
       "symbol": "SWDA.L",
-      "price": 103.99,
+      "price": 104.0,
       "currency": "GBP",
       "change": 0,
       "percentChange": 0,
-      "timestamp": "2026-12-16T15:59:06+00:00",
+      "timestamp": "2026-12-16T16:35:06+00:00",
       "source": "Yahoo Finance"
     }
   },
@@ -136,7 +136,7 @@
     "GBP_EUR": 1.1921
   },
   "crypto": {
-    "ETH_EUR": 1231.43
+    "ETH_EUR": 1270.32
   },
   "primaryError": "HTTP Error 429: Too Many Requests"
 }

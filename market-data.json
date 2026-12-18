@@ -1,6 +1,6 @@
 {
   "provider": "yahoo",
-  "updatedAt": "2026-12-17T21:03:54.691895+00:00",
+  "updatedAt": "2026-12-18T00:40:12.650986+00:00",
   "quotes": {
     "First Solar": {
       "symbol": "FSLR",
@@ -58,11 +58,11 @@
     },
     "Toyota": {
       "symbol": "7203.T",
-      "price": 3273.0,
+      "price": 3276.0,
       "currency": "JPY",
       "change": 0,
       "percentChange": 0,
-      "timestamp": "2026-12-17T06:30:00+00:00",
+      "timestamp": "2026-12-18T00:25:10+00:00",
       "source": "Yahoo Finance"
     },
     "AMD": {
@@ -112,11 +112,11 @@
     },
     "NextEra Energy": {
       "symbol": "NEE",
-      "price": 81.335,
+      "price": 81.33,
       "currency": "USD",
       "change": 0,
       "percentChange": 0,
-      "timestamp": "2026-12-17T20:59:59+00:00",
+      "timestamp": "2026-12-17T21:00:03+00:00",
       "source": "Yahoo Finance"
     },
     "iShares Core MSCI World Acc": {
@@ -136,7 +136,7 @@
     "GBP_EUR": 1.1926
   },
   "crypto": {
-    "ETH_EUR": 1387.69
+    "ETH_EUR": 1349.7
   },
   "primaryError": "HTTP Error 429: Too Many Requests"
 }

@@ -1,6 +1,6 @@
 {
   "provider": "yahoo",
-  "updatedAt": "2026-12-18T05:56:58.979721+00:00",
+  "updatedAt": "2026-12-18T12:28:59.763762+00:00",
   "quotes": {
     "First Solar": {
       "symbol": "FSLR",
@@ -13,11 +13,11 @@
     },
     "BYD": {
       "symbol": "1211.HK",
-      "price": 54.75,
+      "price": 54.95,
       "currency": "HKD",
       "change": 0,
       "percentChange": 0,
-      "timestamp": "2026-12-18T05:41:57+00:00",
+      "timestamp": "2026-12-18T08:08:42+00:00",
       "source": "Yahoo Finance"
     },
     "Netflix": {
@@ -58,11 +58,11 @@
     },
     "Toyota": {
       "symbol": "7203.T",
-      "price": 3299.0,
+      "price": 3314.0,
       "currency": "JPY",
       "change": 0,
       "percentChange": 0,
-      "timestamp": "2026-12-18T05:41:52+00:00",
+      "timestamp": "2026-12-18T06:30:00+00:00",
       "source": "Yahoo Finance"
     },
     "AMD": {
@@ -85,20 +85,20 @@
     },
     "CaixaBank": {
       "symbol": "CABK.MC",
-      "price": 10.395,
+      "price": 10.455,
       "currency": "EUR",
       "change": 0,
       "percentChange": 0,
-      "timestamp": "2026-12-17T16:40:11+00:00",
+      "timestamp": "2026-12-18T12:13:29+00:00",
       "source": "Yahoo Finance"
     },
     "Vanguard S&P 500 Dist ETF": {
       "symbol": "VUSA.L",
-      "price": 106.15,
+      "price": 106.361,
       "currency": "GBP",
       "change": 0,
       "percentChange": 0,
-      "timestamp": "2026-12-17T16:35:14+00:00",
+      "timestamp": "2026-12-18T12:13:54+00:00",
       "source": "Yahoo Finance"
     },
     "Amazon": {
@@ -121,11 +121,11 @@
     },
     "iShares Core MSCI World Acc": {
       "symbol": "SWDA.L",
-      "price": 107.06,
+      "price": 107.33,
       "currency": "GBP",
       "change": 0,
       "percentChange": 0,
-      "timestamp": "2026-12-17T16:35:28+00:00",
+      "timestamp": "2026-12-18T12:13:06+00:00",
       "source": "Yahoo Finance"
     }
   },
@@ -136,7 +136,7 @@
     "GBP_EUR": 1.1926
   },
   "crypto": {
-    "ETH_EUR": 1330.55
+    "ETH_EUR": 1342.98
   },
   "primaryError": "HTTP Error 429: Too Many Requests"
 }

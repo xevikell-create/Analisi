@@ -1,6 +1,6 @@
 {
   "provider": "yahoo",
-  "updatedAt": "2026-12-25T00:51:57.519621+00:00",
+  "updatedAt": "2026-12-25T07:32:44.500922+00:00",
   "quotes": {
     "First Solar": {
       "symbol": "FSLR",
@@ -58,11 +58,11 @@
     },
     "Toyota": {
       "symbol": "7203.T",
-      "price": 3559.0,
+      "price": 3540.0,
       "currency": "JPY",
       "change": 0,
       "percentChange": 0,
-      "timestamp": "2026-12-25T00:36:57+00:00",
+      "timestamp": "2026-12-25T06:30:00+00:00",
       "source": "Yahoo Finance"
     },
     "AMD": {
@@ -136,7 +136,7 @@
     "GBP_EUR": 1.1945
   },
   "crypto": {
-    "ETH_EUR": 1456.74
+    "ETH_EUR": 1465.24
   },
   "primaryError": "HTTP Error 429: Too Many Requests"
 }

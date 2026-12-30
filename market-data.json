@@ -1,6 +1,6 @@
 {
   "provider": "yahoo",
-  "updatedAt": "2026-12-30T02:44:24.123107+00:00",
+  "updatedAt": "2026-12-30T09:58:22.660465+00:00",
   "quotes": {
     "First Solar": {
       "symbol": "FSLR",
@@ -13,11 +13,11 @@
     },
     "BYD": {
       "symbol": "1211.HK",
-      "price": 58.2,
+      "price": 59.25,
       "currency": "HKD",
       "change": 0,
       "percentChange": 0,
-      "timestamp": "2026-12-30T02:29:21+00:00",
+      "timestamp": "2026-12-30T08:08:45+00:00",
       "source": "Yahoo Finance"
     },
     "Netflix": {
@@ -62,7 +62,7 @@
       "currency": "JPY",
       "change": 0,
       "percentChange": 0,
-      "timestamp": "2026-12-30T02:29:20+00:00",
+      "timestamp": "2026-12-30T06:30:00+00:00",
       "source": "Yahoo Finance"
     },
     "AMD": {
@@ -89,16 +89,16 @@
       "currency": "EUR",
       "change": 0,
       "percentChange": 0,
-      "timestamp": "2026-12-29T16:35:05+00:00",
+      "timestamp": "2026-12-30T09:42:41+00:00",
       "source": "Yahoo Finance"
     },
     "Vanguard S&P 500 Dist ETF": {
       "symbol": "VUSA.L",
-      "price": 109.887,
+      "price": 110.25,
       "currency": "GBP",
       "change": 0,
       "percentChange": 0,
-      "timestamp": "2026-12-29T16:35:01+00:00",
+      "timestamp": "2026-12-30T09:43:21+00:00",
       "source": "Yahoo Finance"
     },
     "Amazon": {
@@ -121,11 +121,11 @@
     },
     "iShares Core MSCI World Acc": {
       "symbol": "SWDA.L",
-      "price": 110.79,
+      "price": 111.13434,
       "currency": "GBP",
       "change": 0,
       "percentChange": 0,
-      "timestamp": "2026-12-29T16:35:02+00:00",
+      "timestamp": "2026-12-30T09:43:11+00:00",
       "source": "Yahoo Finance"
     }
   },
@@ -136,7 +136,7 @@
     "GBP_EUR": 1.1988
   },
   "crypto": {
-    "ETH_EUR": 1448.69
+    "ETH_EUR": 1483.41
   },
   "primaryError": "HTTP Error 429: Too Many Requests"
 }

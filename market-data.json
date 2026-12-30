@@ -1,6 +1,6 @@
 {
   "provider": "yahoo",
-  "updatedAt": "2026-12-29T22:10:06.367393+00:00",
+  "updatedAt": "2026-12-30T02:44:24.123107+00:00",
   "quotes": {
     "First Solar": {
       "symbol": "FSLR",
@@ -13,11 +13,11 @@
     },
     "BYD": {
       "symbol": "1211.HK",
-      "price": 55.7,
+      "price": 58.2,
       "currency": "HKD",
       "change": 0,
       "percentChange": 0,
-      "timestamp": "2026-12-29T08:08:04+00:00",
+      "timestamp": "2026-12-30T02:29:21+00:00",
       "source": "Yahoo Finance"
     },
     "Netflix": {
@@ -58,11 +58,11 @@
     },
     "Toyota": {
       "symbol": "7203.T",
-      "price": 3554.0,
+      "price": 3627.0,
       "currency": "JPY",
       "change": 0,
       "percentChange": 0,
-      "timestamp": "2026-12-29T06:30:00+00:00",
+      "timestamp": "2026-12-30T02:29:20+00:00",
       "source": "Yahoo Finance"
     },
     "AMD": {
@@ -136,7 +136,7 @@
     "GBP_EUR": 1.1988
   },
   "crypto": {
-    "ETH_EUR": 1447.55
+    "ETH_EUR": 1448.69
   },
   "primaryError": "HTTP Error 429: Too Many Requests"
 }

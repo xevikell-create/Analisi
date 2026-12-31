@@ -1,6 +1,6 @@
 {
   "provider": "yahoo",
-  "updatedAt": "2026-12-31T03:37:42.631777+00:00",
+  "updatedAt": "2026-12-31T11:39:02.787308+00:00",
   "quotes": {
     "First Solar": {
       "symbol": "FSLR",
@@ -13,11 +13,11 @@
     },
     "BYD": {
       "symbol": "1211.HK",
-      "price": 59.7,
+      "price": 59.9,
       "currency": "HKD",
       "change": 0,
       "percentChange": 0,
-      "timestamp": "2026-12-31T03:22:40+00:00",
+      "timestamp": "2026-12-31T04:08:28+00:00",
       "source": "Yahoo Finance"
     },
     "Netflix": {
@@ -85,20 +85,20 @@
     },
     "CaixaBank": {
       "symbol": "CABK.MC",
-      "price": 10.84,
+      "price": 10.795,
       "currency": "EUR",
       "change": 0,
       "percentChange": 0,
-      "timestamp": "2026-12-30T16:35:39+00:00",
+      "timestamp": "2026-12-31T11:23:38+00:00",
       "source": "Yahoo Finance"
     },
     "Vanguard S&P 500 Dist ETF": {
       "symbol": "VUSA.L",
-      "price": 109.58,
+      "price": 108.924,
       "currency": "GBP",
       "change": 0,
       "percentChange": 0,
-      "timestamp": "2026-12-30T16:55:30+00:00",
+      "timestamp": "2026-12-31T11:23:58+00:00",
       "source": "Yahoo Finance"
     },
     "Amazon": {
@@ -121,11 +121,11 @@
     },
     "iShares Core MSCI World Acc": {
       "symbol": "SWDA.L",
-      "price": 110.58,
+      "price": 109.94,
       "currency": "GBP",
       "change": 0,
       "percentChange": 0,
-      "timestamp": "2026-12-30T16:35:18+00:00",
+      "timestamp": "2026-12-31T11:23:19+00:00",
       "source": "Yahoo Finance"
     }
   },
@@ -136,7 +136,7 @@
     "GBP_EUR": 1.1984
   },
   "crypto": {
-    "ETH_EUR": 1548.04
+    "ETH_EUR": 1548.83
   },
   "primaryError": "HTTP Error 429: Too Many Requests"
 }

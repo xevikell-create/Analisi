@@ -1,14 +1,14 @@
 {
   "provider": "yahoo",
-  "updatedAt": "2026-12-31T19:03:43.354500+00:00",
+  "updatedAt": "2027-01-01T00:44:06.211852+00:00",
   "quotes": {
     "First Solar": {
       "symbol": "FSLR",
-      "price": 145.64,
+      "price": 147.05,
       "currency": "USD",
       "change": 0,
       "percentChange": 0,
-      "timestamp": "2026-12-31T19:03:38+00:00",
+      "timestamp": "2026-12-31T21:00:01+00:00",
       "source": "Yahoo Finance"
     },
     "BYD": {
@@ -22,38 +22,38 @@
     },
     "Netflix": {
       "symbol": "NFLX",
-      "price": 61.865,
+      "price": 62.34,
       "currency": "USD",
       "change": 0,
       "percentChange": 0,
-      "timestamp": "2026-12-31T19:03:42+00:00",
+      "timestamp": "2026-12-31T21:00:00+00:00",
       "source": "Yahoo Finance"
     },
     "Meta Platforms": {
       "symbol": "META",
-      "price": 696.75,
+      "price": 703.13,
       "currency": "USD",
       "change": 0,
       "percentChange": 0,
-      "timestamp": "2026-12-31T19:03:34+00:00",
+      "timestamp": "2026-12-31T21:00:01+00:00",
       "source": "Yahoo Finance"
     },
     "Apple": {
       "symbol": "AAPL",
-      "price": 336.485,
+      "price": 337.33,
       "currency": "USD",
       "change": 0,
       "percentChange": 0,
-      "timestamp": "2026-12-31T19:03:43+00:00",
+      "timestamp": "2026-12-31T21:00:01+00:00",
       "source": "Yahoo Finance"
     },
     "Palantir Technologies": {
       "symbol": "PLTR",
-      "price": 209.15,
+      "price": 210.54,
       "currency": "USD",
       "change": 0,
       "percentChange": 0,
-      "timestamp": "2026-12-31T19:03:42+00:00",
+      "timestamp": "2026-12-31T21:00:01+00:00",
       "source": "Yahoo Finance"
     },
     "Toyota": {
@@ -67,20 +67,20 @@
     },
     "AMD": {
       "symbol": "AMD",
-      "price": 462.089,
+      "price": 466.37,
       "currency": "USD",
       "change": 0,
       "percentChange": 0,
-      "timestamp": "2026-12-31T19:03:43+00:00",
+      "timestamp": "2026-12-31T21:00:01+00:00",
       "source": "Yahoo Finance"
     },
     "Nvidia": {
       "symbol": "NVDA",
-      "price": 134.295,
+      "price": 134.85,
       "currency": "USD",
       "change": 0,
       "percentChange": 0,
-      "timestamp": "2026-12-31T19:03:35+00:00",
+      "timestamp": "2026-12-31T21:00:00+00:00",
       "source": "Yahoo Finance"
     },
     "CaixaBank": {
@@ -103,20 +103,20 @@
     },
     "Amazon": {
       "symbol": "AMZN",
-      "price": 268.62,
+      "price": 270.02,
       "currency": "USD",
       "change": 0,
       "percentChange": 0,
-      "timestamp": "2026-12-31T19:03:42+00:00",
+      "timestamp": "2026-12-31T21:00:01+00:00",
       "source": "Yahoo Finance"
     },
     "NextEra Energy": {
       "symbol": "NEE",
-      "price": 82.27,
+      "price": 82.25,
       "currency": "USD",
       "change": 0,
       "percentChange": 0,
-      "timestamp": "2026-12-31T19:03:42+00:00",
+      "timestamp": "2026-12-31T21:50:54+00:00",
       "source": "Yahoo Finance"
     },
     "iShares Core MSCI World Acc": {
@@ -136,7 +136,7 @@
     "GBP_EUR": 1.2005
   },
   "crypto": {
-    "ETH_EUR": 1498.88
+    "ETH_EUR": 1515.5
   },
   "primaryError": "HTTP Error 429: Too Many Requests"
 }

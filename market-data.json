@@ -1,6 +1,6 @@
 {
   "provider": "yahoo",
-  "updatedAt": "2027-01-01T00:44:06.211852+00:00",
+  "updatedAt": "2027-01-01T07:42:34.808700+00:00",
   "quotes": {
     "First Solar": {
       "symbol": "FSLR",
@@ -136,7 +136,7 @@
     "GBP_EUR": 1.2005
   },
   "crypto": {
-    "ETH_EUR": 1515.5
+    "ETH_EUR": 1513.75
   },
   "primaryError": "HTTP Error 429: Too Many Requests"
 }
